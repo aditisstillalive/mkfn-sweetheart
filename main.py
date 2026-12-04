@@ -8,5 +8,6 @@ for h in H:
  if'u'>h:c=h
  elif{*L(m)}&{*L(h)[1:]}:R+=N(h)
 R=[*dict.fromkeys(R)]
+while len(' '.join(R))>400-~len(o)*-(L(' '.join(R))==L(c)[1:])and R[2:]:R.pop()
 R+=[o]*(L(' '.join(R))==L(c)[1:])
 json.dump(dict(reply=' '.join(R),remember=textwrap.wrap(' '.join(dict.fromkeys(N(m))),100)[:10]),open('/output'+f[6:-2]+'out','w'))
